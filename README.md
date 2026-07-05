@@ -222,42 +222,8 @@ Health check.
 | Word | `.docx` | `python-docx` |
 | PowerPoint | `.pptx` | `python-pptx` |
 | CSV | `.csv` | `pandas` |
-| Plain Text | `.txt` | Built-in |
 
 ---
-
-## Configuration
-
-| Parameter | Location | Default |
-|-----------|----------|---------|
-| Chunk size | `chunker.py:3` | 1000 characters |
-| Chunk overlap | `chunker.py:4` | 200 characters |
-| Number of results | `vectordb.py:17` | 3 |
-| Distance threshold | `vectordb.py:26` | 1.5 |
-| ChromaDB path | `vectordb.py:6` | `../data/chroma_db` |
-| Upload directory | `main.py:16` | `backend/uploads/` |
-| Allowed extensions | `main.py:20` | .pdf, .docx, .pptx, .csv, .txt |
-| LLM model | `llm.py:43` | `mistral-small-latest` |
-| API base URL | `llm.py:32` | `https://api.mistral.ai/v1/chat/completions` |
-
 ---
 
-## Testing
 
-```bash
-# Run the manual test script (update the file path first)
-cd backend
-python test.py
-```
-
----
-
-## Future Improvements
-
-- [ ] Ollama integration (already in requirements.txt) for local LLM inference
-- [ ] Document deletion endpoint
-- [ ] Listing / managing uploaded documents
-- [ ] Retrieval feedback (thumbs up/down)
-- [ ] Streaming responses via Server-Sent Events (SSE)
-- [ ] OCR for scanned PDFs
-- [ ] User authentication and multi-tenant collections
