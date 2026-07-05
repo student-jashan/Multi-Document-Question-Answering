@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Document Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<h2>🤖 AI Docs</h2>
+
+<p>Upload PDF, DOCX, PPTX, CSV, TXT and chat instantly.</p>
+
+<div class="upload-card">
+
+<input type="file" id="fileInput">
+
+<button onclick="uploadFile()">
+📤 Upload Document
+</button>
+
+</div>
+
+<div class="supported">
+<small>Supported: PDF, DOCX, PPTX, CSV, TXT</small>
+</div>
+
+</div>
+
+
+<!-- MAIN CHAT -->
+<div class="main">
+
+<div class="header">
+<h1>Document RAG Assistant</h1>
+</div>
+
+
+<div id="chatBox">
+<div class="bot-message">
+👋 Hello! Upload a document and ask me anything from it.
+</div>
+</div>
+
+
+<div class="input-area">
+
+<input
+type="text"
+id="question"
+placeholder="Ask questions from your documents..."
+>
+
+<button onclick="askQuestion()">➤</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
