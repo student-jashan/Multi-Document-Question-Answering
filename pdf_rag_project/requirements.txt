@@ -4,6 +4,10 @@ streamlit
 pypdf
 sentence-transformers
 chromadb
-ollama
 python-multipart
 mistralai
+requests
+python-dotenv
+pandas
+python-docx
+python-pptx
